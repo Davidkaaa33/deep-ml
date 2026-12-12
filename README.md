@@ -1,20 +1,20 @@
 # Deep-ML
 
-My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
-
-**40** solved · 40 problems
-
-![Coverage](./coverage.svg)
-
-[**Browse the interactive portfolio**](https://Davidkaaa33.github.io/deep-ml/) to replay this filling in over time.
+Python solutions to 40 [Deep-ML](https://www.deep-ml.com/) exercises.
 
 ## How I practice
 
-I first solve each problem independently, usually starting with the most straightforward correct implementation. Then I review the explanation or alternative solution, rewrite it more cleanly or efficiently, and check the **computational complexity, numerical behavior and trade-offs** behind the improved version.
+I tried two ways to fit a linear regression. The [normal equation](problems/0014-linear-regression-using-normal-equation/solution.py) only works here if the columns of the input matrix are linearly independent. With [gradient descent](problems/0015-linear-regression-using-gradient-descent/solution.py) I can skip that inverse, at the cost of choosing a learning rate and a stopping point.
+
+Other examples include [Adam](problems/0049-implement-adam-optimization-algorithm/solution.py), [stratified folds](problems/0840-implement-stratified-k-fold-cross-validation/solution.py) and [ROC curves](problems/0276-implement-roc-curve-calculation/solution.py).
+
+To replay the [solution history](progress.json), run `python -m http.server 8000 --bind 127.0.0.1` from this repository and open [the timeline](http://127.0.0.1:8000/docs/).
+
+![Solved problems by difficulty](./coverage.svg)
 
 ## Problems
 
-| | Difficulty | Solved | |
+| Problem | Difficulty | Solved | Solution |
 | --- | --- | --- | --- |
 | [Implement K-Nearest Neighbors](https://www.deep-ml.com/problems/173) | Medium | 2026-10-29 | [solution](problems/0173-implement-k-nearest-neighbors) |
 | [Implement Hinge Loss for SVM](https://www.deep-ml.com/problems/283) | Easy | 2026-10-29 | [solution](problems/0283-implement-hinge-loss-for-svm) |
